@@ -17,6 +17,3 @@ console.log(typeof course);
 var score = undefined;
 console.log(score);
 console.log(typeof score);
-
-console.log(score);
-console.log(typeof score);

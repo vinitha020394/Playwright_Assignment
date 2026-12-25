@@ -1,0 +1,21 @@
+{
+  "name": "playwright_assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vinitha020394/Playwright_Assignment.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vinitha020394/Playwright_Assignment/issues"
+  },
+  "homepage": "https://github.com/vinitha020394/Playwright_Assignment#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
